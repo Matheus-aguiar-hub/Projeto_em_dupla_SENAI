@@ -1,0 +1,159 @@
+body {
+    background-image: linear-gradient(to right, #ffffff 70%, rgba(74, 229, 211, 1) 20%);
+    padding-left: clamp(5rem, 5vw, 5rem);
+    padding-right: clamp(5rem, 5vw, 5rem);
+    padding-top: clamp(7rem, 7vw, 7rem);
+    max-height: 100%;
+    max-width: 100%;
+}
+
+header {
+    height: clamp(3rem, 5vw, 3rem);
+    padding: 10px 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nike {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.centroheader {
+    font-size: clamp(3rem, 5vw, 3rem);
+    margin-left: clamp(20rem, 5vw, 20rem);
+    gap: clamp(2rem, 5vw, 2rem);
+    font-family: "Oswald", sans-serif;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imgcentroheader {
+    min-width: clamp(5rem, 5vw, 5rem);
+    max-width: clamp(5rem, 5vw, 5rem);
+    min-height: clamp(2.5rem, 3vw, 2.5rem);
+    max-height: clamp(2.5rem, 3vw, 2.5rem);
+    font-size: clamp(1.8rem, 2vw, 1.8rem);
+    gap: clamp(2rem, 2vw, 2rem);
+    background-color: black;
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main {
+    padding-left: clamp(1.5rem, 2vw, 1.5rem);
+    padding-top: clamp(10rem, 10vw, 10rem);
+    max-width: 100%;
+    display: flex;
+}
+
+.elipse {
+    height: 300px;
+    width: 18px;
+}
+
+.textos {
+    min-width: clamp(2rem, 20vw, 1rem);
+    min-height: clamp(1rem, 3vw, 1rem);
+    max-height: clamp(5rem, 5vw, 5rem);
+    display: flex;
+    justify-content: space-between;
+    gap: clamp(10rem, 15vw, 15rem);
+
+}
+
+.texto1 {
+    min-width: clamp(2rem, 20vw, 1rem);
+    max-width: clamp(30rem, 30vw, 30rem);
+    min-height: clamp(1rem, 3vw, 1rem);
+    max-height: clamp(5rem, 3vw, 5rem);
+    font-weight: bold;
+    font-family: "Oswald", sans-serif;
+    justify-content: space-between;
+    flex-direction: column
+}
+
+h1 {
+    font-size: clamp(0.1rem, 5vw, 3rem);
+}
+
+h2 {
+    font-size: clamp(0.1rem, 5vw, 2.8rem);
+    margin-left: clamp(8rem, 30vw, 5rem);
+    margin-top: clamp(1rem, 1vw, 5rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.texto1img {
+    min-width: clamp(0.1rem, 1vw, 0.1rem);
+    max-width: clamp(5rem, 5vw, 5rem);
+    min-height: clamp(0.2rem, 3vw, 0.2rem);
+    max-height: clamp(0.2rem, 3vw, 0.2rem);
+    margin-left: clamp(15rem, 30vw, 15rem);
+    gap: clamp(2rem, 2vw, 2rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.texto2 {
+    min-width: clamp(20rem, 20vw, 20rem);
+    max-width: clamp(30rem, 30vw, 30rem);
+    min-height: clamp(5rem, 3vw, 5rem);
+    max-height: clamp(5rem, 3vw, 5rem);
+    font-size: clamp(1rem, 5vw, 2rem);
+    font-family: "Oswald", sans-serif;
+    justify-content: end;
+    align-items: end;
+    display: flex;
+}
+
+.pre-order {
+    min-width: clamp(10rem, 2vw, 10rem);
+    max-width: clamp(15rem, 10vw, 15rem);
+    min-height: clamp(3rem, 3vw, 3rem);
+    max-height: clamp(3rem, 3vw, 3rem);
+    margin-left: clamp(5rem, 30vw, 5rem);
+    margin-top: clamp(10rem, 30vw, 10rem);
+    gap: clamp(1rem, 2vw, 1rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: black;
+}
+
+.tenis {
+    transform: translate(696px, -100px);
+    position: absolute;
+}
+
+.tenis img {
+    min-width: clamp(70rem, 70vw, 70rem);
+    max-width: clamp(70rem, 70vw, 70rem);
+    min-height: clamp(30rem, 30vw, 30rem);
+    max-height: clamp(30rem, 30vw, 30rem);
+}
+
+footer {
+    padding-left: clamp(1.5rem, 2vw, 1.5rem);
+    padding-right: clamp(5rem, 5vw, 5rem);
+    padding-top: clamp(10rem, 10vw, 10rem);
+    font-size: clamp(1rem, 1vw, 1rem);
+    max-height: 100%;
+    max-width: 100%;
+    font-weight: bold;
+    font-family: "Oswald", sans-serif;
+}
